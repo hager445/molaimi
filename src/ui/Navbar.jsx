@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import LanguageMenu from "./LanguageMenu";
-import { useLocation } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import Button from "./Button";
 import { BsPerson } from "react-icons/bs";
@@ -11,11 +11,11 @@ export default function Navbar() {
   const path = location.pathname;
   const { t } = useTranslation();
   const [isOpen, setIsOpen] = useState(false);
-
+  const navigate = useNavigate();
   const isAuthPage = path?.includes("register") || path?.includes("login");
 
   return (
-    <nav className="bg-white shadow-sm sticky top-0 z-50 px-4 sm:px-8 py-4">
+    <nav className="bg-white shadow-sm sticky left-0 right-0 top-0 z-50 px-4 sm:px-8 py-4">
       <div className="flex justify-between items-center">
         {/* Logo & Info */}
         <div className="flex items-center gap-4">
@@ -52,6 +52,9 @@ export default function Navbar() {
             </Button>
 
             <Button
+              onClick={() => {
+                navigate("/login");
+              }}
               bgColor="bg-[var(--main-color)]"
               icon={<BsPerson />}
               hoverColor="hover:bg-black"

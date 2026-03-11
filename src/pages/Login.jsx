@@ -1,15 +1,17 @@
 import React from "react";
 import { useTranslation } from "react-i18next";
+import { useNavigate } from "react-router-dom";
 
 export default function Login() {
   const { t } = useTranslation();
+  const navigate = useNavigate();
   return (
     <>
       <div className="min-h-screen flex flex-col md:flex-row">
         {/* Illustration Section */}
         <div className="hidden md:flex md:w-1/2 items-center justify-center p-12 bg-white">
           <img
-            src="WhatsApp Image 2026-02-28 at 6.24.35 AM.jpeg"
+            src="/assets/images/molami3.webp"
             alt="Login Illustration"
             className="max-w-lg"
           />
@@ -42,11 +44,11 @@ export default function Login() {
                   {t("googleLogin")}
                 </button>
                 <button className="w-full flex items-center justify-center gap-3 py-2 px-4 bg-black text-white rounded-lg text-sm font-bold hover:bg-gray-800 transition">
-                  <img
+                  {/* <img
                     src="https://img.icons8.com/ios-filled/24/ffffff/apple-logo.png"
                     alt="Apple"
                     className="w-5 h-5"
-                  />
+                  /> */}
                   {t("appleLogin")}
                 </button>
               </div>
@@ -113,6 +115,9 @@ export default function Login() {
               <p className="text-xs text-gray-500 mb-4">{t("noAccount")}</p>
               <div className="flex justify-center gap-4 text-xs font-bold text-[#4D8076]">
                 <a
+                  onClick={() => {
+                    navigate("/student/register");
+                  }}
                   href="#"
                   className="hover:underline border-b border-[#4D8076]"
                 >
@@ -120,6 +125,9 @@ export default function Login() {
                 </a>
                 <span className="text-gray-200">|</span>
                 <a
+                  onClick={() => {
+                    navigate("/tutor/register");
+                  }}
                   href="#"
                   className="hover:underline border-b border-[#4D8076]"
                 >
