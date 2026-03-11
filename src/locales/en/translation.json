@@ -1,0 +1,263 @@
+{
+    "registerStudents": "Register for Students",
+    "registerTutors": "Register for Tutors",
+    "registerSaler": "Register for Salers",
+    "registerTitle": "Student Registration",
+    "continueGoogle": "Continue with Google",
+    "continueApple": "Continue with Apple",
+    "fillFields": "Please fill in the fields to complete registration",
+    "name": "Enter your name",
+    "stage": "Study stage",
+    "grade": "Select grade",
+    "email": "Enter your email",
+    "confirmEmail": "Confirm email",
+    "phone": "Enter phone number",
+    "country": "Saudi Arabia (+03:00)",
+    "password": "Enter password",
+    "register": "Register",
+    "haveAccount": "Already have an account? Click",
+    "login": "Login",
+    "teacherRegister": "Register as a teacher",
+    "loginTitle": "Login to Moalemy Platform",
+    "googleLogin": "Continue with Google",
+    "appleLogin": "Continue with Apple",
+    "enterLoginData": "Please enter login details",
+    "emailPlaceholder": "Enter your email",
+    "passwordPlaceholder": "Enter your password",
+    "forgotPassword": "Forgot password?",
+    "rememberMe": "Remember me",
+    "loginButton": "Login",
+    "noAccount": "Don't have an account? Register now",
+    "studentRegister": "Register as Student",
+    "primary_stage": "Primary",
+    "middle_stage": "Middle",
+    "high_stage": "High",
+    "grade_1": "Grade 1",
+    "grade_2": "Grade 2",
+    "grade_3": "Grade 3",
+    "grade_4": "Grade 4",
+    "university_degree": "University Degree",
+    "city": "City",
+    "address": "Address",
+    "gender": "Gender",
+    "male": "Male",
+    "female": "Female",
+    "platformApproved": "Platform accredited by:",
+    "nationalCenter": "National eLearning Center",
+    "educationalVideos": "Educational Videos",
+    "giftCards": "Gift Cards",
+    "joinUs": "Join Us",
+    "morning": "Morning",
+    "evening": "Evening",
+    "search": "Search",
+    "preferred_time": "Preferred Time",
+    "terms_text": "By clicking on \"Register\", you agree to the terms of use of the Moalimy platform, and acknowledge that you have read the privacy policy. You also agree to receive emails, calls or SMS messages from the Moalimy platform to the email and number you provide for informational and/or marketing purposes. Consent to receiving marketing messages is not a condition for using the services of the Moalimy platform. You understand that you can opt out at any time by submitting a request to the Moalimy platform administration.",
+    "teaching_experience_placeholder": "Please enter the teaching experiences and skills you can provide to students (this is the only field visible to students, so please make sure to write it carefully)",
+    "marketing_experience_placeholder": "Please enter your marketing experiences and skills",
+    "choosePackage": "Choose the Right Package",
+    "primary": "Primary",
+    "middle": "Middle",
+    "high": "High School",
+    "international": "International",
+    "university": "University",
+    "qiyas": "Qiyas",
+    "skillsDevelopment": "Skills Development",
+    "mixedPackage": "Mixed Package",
+    "childrenFoundation": "Children Foundation",
+    "quran": "Quran",
+    "math": "Mathematics",
+    "science": "Science",
+    "arabic": "Arabic Language",
+    "english": "English Language",
+    "socialStudies": "Social Studies",
+    "mathPackage": "Mathematics Package",
+    "computer": "Computer",
+    "ipad": "iPad",
+    "smartDevices": "Smart Devices",
+    "mathTeacherDescription": "Math teacher for all primary grades:",
+    "lessonDuration": "Lesson duration 60 minutes",
+    "lessonFollowUp": "Lesson follow-up",
+    "homeworkHelp": "Homework assistance",
+    "examPractice": "Exam practice",
+    "package8Lessons": "8 Lessons",
+    "package2Lessons": "2 Lessons",
+    "urgentLesson": "Urgent Lesson",
+    "today": "Today",
+    "lessonPrice": "Lesson price",
+    "viewDetails": "View Details",
+    "teachers": {
+        "1": {
+            "name": "Ahmed Mohamed",
+            "subject": "Math",
+            "education": "BSc Math",
+            "exp": "5 years experience",
+            "available": [
+                "AM",
+                "PM"
+            ]
+        },
+        "2": {
+            "name": "Sara Ali",
+            "subject": "Science",
+            "education": "BSc Science",
+            "exp": "3 years experience",
+            "available": [
+                "AM"
+            ]
+        },
+        "3": {
+            "name": "Mahmoud Hassan",
+            "subject": "Arabic",
+            "education": "BSc Arabic",
+            "exp": "7 years experience",
+            "available": [
+                "PM"
+            ]
+        },
+        "4": {
+            "name": "Hend Samir",
+            "subject": "English",
+            "education": "BSc English",
+            "exp": "4 years experience",
+            "available": [
+                "AM",
+                "PM"
+            ]
+        },
+        "5": {
+            "name": "Ali Farouk",
+            "subject": "Computer Science",
+            "education": "BSc CS",
+            "exp": "6 years experience",
+            "available": [
+                "PM"
+            ]
+        }
+    },
+    "next": "next",
+    "previous": "previous",
+    "teacherName": "teacherName",
+    "viewSchedule": "View Schedule",
+    "availableTimesTitle": "Teacher Available Times",
+    "availableTimesDesc": "Here you can find the available lesson times for the teacher that can be booked. Please choose the times that suit you.",
+    "packageName": "Package Name",
+    "packageType": "Type",
+    "lessonsPerWeek": "Lessons per week",
+    "packageChildren": "Kids Foundation Package",
+    "twoLessons": "2 Lessons",
+    "note": "After selecting the lesson times for the week, the student can later change them if desired.",
+    "day": "Day",
+    "date": "Date",
+    "thursday": "Thursday",
+    "friday": "Friday",
+    "saturday": "Saturday",
+    "sunday": "Sunday",
+    "monday": "Monday",
+    "tuesday": "Tuesday",
+    "wednesday": "Wednesday",
+    "book": "Book",
+    "requestAlternativeTimes": "Request Alternative Times",
+    "editTimes": "Edit Times",
+    "cartContents": "Cart Contents",
+    "timeRemaining": "Time Remaining",
+    "proceedToPayment": "Proceed to Payment",
+    "addToCart": "Add to Cart",
+    "lessonTimes": "Lesson Times",
+    "totalLessons": "Total Lessons",
+    "packagePrice": "Package Price",
+    "actions": "Actions",
+    "remove": "Remove",
+    "totalDue": "Total Due",
+    "currency": "SAR",
+    "addAnotherPackage": "Add Another Package",
+    "continueToPayment": "Continue to Payment",
+    "footerDescription": "The first Arab platform providing the best teachers to offer private lessons for students in the Gulf region at competitive prices, with high flexibility allowing to change teachers and select suitable times to achieve academic excellence.",
+    "contactUs": "Contact Us",
+    "aboutUs": "About Hassatak",
+    "home": "Home",
+    "marketerRegister": "Marketer Registration",
+    "subscriptions": "Subscriptions",
+    "curriculumGuide": "Curriculum Guide",
+    "more": "More",
+    "aboutPlatform": "About the Platform",
+    "faq": "FAQ",
+    "howItWorks": "How It Works",
+    "termsConditions": "Terms & Conditions",
+    "privacyPolicy": "Privacy Policy",
+    "copyright": "Copyright © {{year}} moalimy.com All Rights Reserved",
+    "benefits": {
+        "cards": [
+            {
+                "color": "#8B2323",
+                "icon": "light-on.png",
+                "title": "Experience",
+                "text": "Provides a unique and personalized learning experience"
+            },
+            {
+                "color": "black",
+                "icon": "user-credentials.png",
+                "title": "Habits",
+                "text": "Enhances good study habits"
+            },
+            {
+                "color": "gray-400",
+                "icon": "conference-call.png",
+                "title": "Performance",
+                "text": "Improves academic performance and personal growth"
+            },
+            {
+                "color": "#D98E73",
+                "icon": "gender-neutral-user.png",
+                "title": "Thinking",
+                "text": "Encourages higher-level thinking"
+            },
+            {
+                "color": "#5D9289",
+                "icon": "graduation-cap.png",
+                "title": "Learning",
+                "text": "Helps to become an independent learner"
+            },
+            {
+                "color": "black",
+                "icon": "classroom.png",
+                "title": "School",
+                "text": "Supports classroom learning"
+            }
+        ],
+        "highlight": {
+            "title": "Investing in Your Children’s Education",
+            "quote": "The best investment is what you put into your children’s minds today to reap the rewards tomorrow"
+        }
+    },
+    "hero": {
+        "subtitle": "The Leading Platform for Providing Tutors",
+        "title": "Private Tutoring \n Online",
+        "description": "Hassatak platform is innovatively designed to provide multiple options to access a top selection of tutors for online private lessons to achieve academic excellence.",
+        "imageAlt": "student"
+    },
+    "steps": {
+        "title": "Steps to Register on the Platform",
+        "cards": [
+            "Register on the Platform",
+            "Choose a Plan and Teacher",
+            "Payment and Start Lessons"
+        ]
+    },
+    "reviews": {
+        "title": "تقييم العملاء",
+        "cards": [
+            {
+                "text": "ومع نهاية الترم الثاني شكراً لكم فعلاً ارتحت كثير وبنتي تفوقت كثير بالدرجات وزاد حماسها للمذاكرة والمعلمات مره متعاونات وما ينهون الحصة إلا ومتأكدين من فهمها للدرس ويعطون فوق الوقت لاحظت انهم جداً جداً مهتمين بالتعليم.",
+                "author": "والدة طفلين"
+            },
+            {
+                "text": "تجربتي مع منصة معلمي رائعة جداً بدأت قبل الاختبارات النصف الأول بأسبوع، أخذت 4 حصص مكثفة وقدرت أجيب درجة عالية النصف الثاني أشتركت من البداية والحمد لله درجاتي كاملة والمعلمة مرة شاطرة وتوصل المعلومة بطريقة مبسطة مرة.",
+                "author": "طالبة أول ثانوي"
+            },
+            {
+                "text": "ماشاء الله منصة معلمي أكثر من رائعة 😍 المعلمات جداً رائعات في شرحهم 👌 ماقد طلعت من الحصة إلا وأنا فاهمه 👩‍🏫 الدرس ماشاء الله .",
+                "author": "لمى"
+            }
+        ]
+    }
+}

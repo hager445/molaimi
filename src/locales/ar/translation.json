@@ -1,0 +1,261 @@
+{
+    "registerStudents": "التسجيل للطلاب والطالبات",
+    "registerTutors": "التسجيل للمعلمين والمعلمات",
+    "registerSaler": "التسجيل للمسوقين",
+    "registerTitle": "التسجيل للطلاب والطالبات",
+    "continueGoogle": "المتابعة باستخدام جوجل",
+    "continueApple": "المتابعة باستخدام آبل",
+    "fillFields": "نأمل تعبئة الحقول وإكمال عملية التسجيل",
+    "name": "يرجى إدخال الإسم",
+    "stage": "المرحلة الدراسية",
+    "grade": "اختر الصف الدراسي",
+    "email": "يرجى إدخال البريد الإلكتروني",
+    "confirmEmail": "إعادة إدخال البريد الإلكتروني",
+    "phone": "يرجى إدخال رقم الجوال",
+    "country": "المملكة العربية السعودية (+03:00)",
+    "password": "يرجى إدخال كلمة المرور",
+    "register": "تسجيل",
+    "haveAccount": "إذا كنت مسجلاً مسبقاً، يمكنك الدخول مباشرة للمنصة من خلال الضغط على",
+    "login": "تسجيل الدخول",
+    "teacherRegister": "التسجيل كمعلم أو معلمة",
+    "loginTitle": "تسجيل الدخول في منصة معلمي",
+    "googleLogin": "المتابعة باستخدام جوجل",
+    "appleLogin": "المتابعة باستخدام أبل",
+    "enterLoginData": "يرجى إدخال بيانات تسجيل الدخول",
+    "emailPlaceholder": "يرجى إدخال البريد الإلكتروني",
+    "passwordPlaceholder": "يرجى إدخال كلمة المرور",
+    "forgotPassword": "استعادة كلمة المرور؟",
+    "rememberMe": "تذكرني",
+    "loginButton": "تسجيل الدخول",
+    "noAccount": "لا يوجد لديك حساب، يمكنك التسجيل الآن؟",
+    "studentRegister": "التسجيل للطلاب والطالبات",
+    "primary_stage": "الابتدائية",
+    "middle_stage": "الإعدادية",
+    "high_stage": "الثانوية",
+    "grade_1": "الصف الأول",
+    "grade_2": "الصف الثاني",
+    "grade_3": "الصف الثالث",
+    "grade_4": "الصف الرابع",
+    "university_degree": "الشهادة الجامعية",
+    "city": "المدينة",
+    "address": "العنوان",
+    "gender": "الجنس",
+    "platformApproved": "المنصة معتمدة من:",
+    "nationalCenter": "المركز الوطني للتعليم الإلكتروني",
+    "educationalVideos": "فيديوهات تعليمية",
+    "giftCards": "بطاقات هدايا",
+    "joinUs": "اشترك معنا",
+    "male": "ذكر",
+    "female": "أنثى",
+    "preferred_time": "الفترة المفضلة",
+    "search": "بحث",
+    "morning": "صباح",
+    "evening": "مساء",
+    "terms_text": "بالضغط على زر \"التسجيل\"، فإنك توافق على شروط الاستخدام الخاصة بمنصة معلمي، وتقر بأنك قد قرأت سياسة الخصوصية. كما توافق على تلقي رسائل بريد إلكتروني أو مكالمات أو رسائل نصية (SMS) من منصة معلمي على البريد الإلكتروني ورقم الهاتف اللذين قمت بتقديمهما، وذلك لأغراض معلوماتية و/أو تسويقية. إن الموافقة على تلقي الرسائل التسويقية ليست شرطًا لاستخدام خدمات منصة معلمي. كما تفهم أنه يمكنك إلغاء الاشتراك في أي وقت عن طريق تقديم طلب إلى إدارة منصة معلمي.",
+    "teaching_experience_placeholder": "يرجى إدخال الخبرات والمهارات التعليمية التي تستطيع تقديمها للطلاب (هذا الحقل هو الوحيد الذي يظهر للطلاب لذلك يرجى الحرص على كتابته بشكل جيد)",
+    "marketing_experience_placeholder": "يرجى إدخال الخبرات والمهارات التسويقية",
+    "choosePackage": "اختر الباقة المناسبة",
+    "primary": "الابتدائي",
+    "middle": "المتوسط",
+    "high": "الثانوي",
+    "international": "دولي",
+    "university": "الجامعة",
+    "qiyas": "قياس",
+    "skillsDevelopment": "تطوير مهارات",
+    "mixedPackage": "باقة متنوعة",
+    "childrenFoundation": "تأسيس الأطفال",
+    "quran": "القرآن الكريم",
+    "math": "الرياضيات",
+    "science": "العلوم",
+    "arabic": "اللغة العربية",
+    "english": "اللغة الإنجليزية",
+    "socialStudies": "الاجتماعيات",
+    "mathPackage": "باقة الرياضيات",
+    "computer": "كمبيوتر",
+    "ipad": "آيباد",
+    "smartDevices": "أجهزة ذكية",
+    "mathTeacherDescription": "معلم أو معلمة لمادة الرياضيات لجميع صفوف المرحلة الابتدائية :",
+    "lessonDuration": "مدة الحصة 60 دقيقة",
+    "lessonFollowUp": "متابعة الدروس",
+    "homeworkHelp": "مساعدة في حل الواجبات",
+    "examPractice": "التدريب على الاختبارات",
+    "package8Lessons": "8 حصص",
+    "package2Lessons": "2 حصص",
+    "urgentLesson": "حصة مستعجلة",
+    "today": "اليوم",
+    "lessonPrice": "سعر الحصة",
+    "viewDetails": "عرض التفاصيل",
+    "teachers": {
+        "1": {
+            "name": "أحمد محمد",
+            "subject": "رياضيات",
+            "education": "بكالوريوس رياضيات",
+            "exp": "5 سنوات خبرة",
+            "available": [
+                "صباحاً",
+                "مساءً"
+            ]
+        },
+        "2": {
+            "name": "سارة علي",
+            "subject": "علوم",
+            "education": "بكالوريوس علوم",
+            "exp": "3 سنوات خبرة",
+            "available": [
+                "صباحاً"
+            ]
+        },
+        "3": {
+            "name": "محمود حسن",
+            "subject": "لغة عربية",
+            "education": "بكالوريوس لغة عربية",
+            "exp": "7 سنوات خبرة",
+            "available": [
+                "مساءً"
+            ]
+        },
+        "4": {
+            "name": "هند سمير",
+            "subject": "لغة إنجليزية",
+            "education": "بكالوريوس لغة إنجليزية",
+            "exp": "4 سنوات خبرة",
+            "available": [
+                "صباحاً",
+                "مساءً"
+            ]
+        },
+        "5": {
+            "name": "علي فاروق",
+            "subject": "حاسوب",
+            "education": "بكالوريوس علوم حاسوب",
+            "exp": "6 سنوات خبرة",
+            "available": [
+                "مساءً"
+            ]
+        }
+    },
+    "next": "التالي",
+    "previous": "السابق",
+    "teacherName": "اسم المعلم",
+    "viewSchedule": "استعرض الأوقات",
+    "availableTimesTitle": "لأوقات المتاحة للمعلم",
+    "availableTimesDesc": "تجدون أوقات الحصص المتوفرة للمعلم والتي يمكن حجزها، نأمل حجز الأوقات المناسبة لكم",
+    "packageName": "اسم الباقة",
+    "packageType": "النوع",
+    "lessonsPerWeek": "عدد الحصص في الأسبوع",
+    "packageChildren": "باقة تأسيس الأطفال",
+    "twoLessons": "2 حصص",
+    "note": "بعد اختيار أوقات الحصص في الأسبوع، يمكن للطالب لاحقاً إمكانية تغييرها في حال رغبته.",
+    "day": "اليوم",
+    "date": "التاريخ",
+    "thursday": "الخميس",
+    "friday": "الجمعة",
+    "saturday": "السبت",
+    "sunday": "الأحد",
+    "monday": "الإثنين",
+    "book": "حجز",
+    "requestAlternativeTimes": "طلب أوقات بديلة",
+    "editTimes": "تعديل الأوقات",
+    "remove": "إزالة",
+    "cartContents": "محتويات السلة",
+    "timeRemaining": "الوقت المتبقي للحجز",
+    "totalDue": "الإجمالي المستحق",
+    "addAnotherPackage": "اضافة باقة أخرى",
+    "proceedToPayment": "الاستمرار إلى الدفع",
+    "currency": "ريال سعودي",
+    "addToCart": "إضافة للسلة",
+    "lessonTimes": "أوقات الحصص",
+    "totalLessons": "مجموع الحصص",
+    "packagePrice": "سعر الباقة",
+    "actions": "الإجراءات",
+    "continueToPayment": "الاستمرار إلى الدفع",
+    "footerDescription": "المنصة العربية الأولى التي توفر أفضل المعلمين والمعلمات لتقديم الدروس الخاصة للطلاب والطالبات في منطقة الخليج العربي بأسعار منافسة، ومرونة عالية تتيح إمكانية تغيير المعلمين واختيار الأوقات المناسبة للحصول على الدروس الخاصة بما يحقق التفوق العلمي للطلاب والطالبات في مسيرتهم التعليمية.",
+    "contactUs": "تواصل معنا",
+    "aboutUs": "عن حصتك",
+    "home": "الصفحة الرئيسية",
+    "marketerRegister": "التسجيل كمسوق",
+    "subscriptions": "الاشتراكات",
+    "curriculumGuide": "دليل تعريف المقررات",
+    "more": "المزيد",
+    "aboutPlatform": "حول المنصة",
+    "faq": "الأسئلة الشائعة",
+    "howItWorks": "كيف تعمل المنصة",
+    "termsConditions": "شروط وأحكام",
+    "privacyPolicy": "سياسة الخصوصية",
+    "copyright": "حقوق النشر © {{year}} moalimy.com جميع الحقوق محفوظة",
+    "benefits": {
+        "cards": [
+            {
+                "color": "#8B2323",
+                "icon": "light-on.png",
+                "title": "التجربة",
+                "text": "يقدم تجربة تعليمية فريدة وفردية"
+            },
+            {
+                "color": "black",
+                "icon": "user-credentials.png",
+                "title": "العادات",
+                "text": "يزيد من عادات الدراسة الجيدة"
+            },
+            {
+                "color": "gray-400",
+                "icon": "conference-call.png",
+                "title": "الأداء",
+                "text": "يحسن الأداء الأكاديمي والنمو الشخصي"
+            },
+            {
+                "color": "#D98E73",
+                "icon": "gender-neutral-user.png",
+                "title": "التفكير",
+                "text": "يشجع على مستوى أعلى من التفكير"
+            },
+            {
+                "color": "#5D9289",
+                "icon": "graduation-cap.png",
+                "title": "التعلم",
+                "text": "يساعد على أن تصبح متعلماً مستقلاً"
+            },
+            {
+                "color": "black",
+                "icon": "classroom.png",
+                "title": "المدرسة",
+                "text": "يدعم التعلم داخل الفصل"
+            }
+        ],
+        "highlight": {
+            "title": "الاستثمار في تعليم الأبناء",
+            "quote": "أفضل استثمار هو ما تضعه في عقول أبنائك اليوم ليحصدوا ثماره غداً"
+        }
+    },
+    "hero": {
+        "subtitle": "المنصة الأولى لتوفير معلمين ومعلمات",
+        "title": "التدريس الخاص \n عن بعد",
+        "description": "تم تصميم منصة حصتك بشكل مبتكر لتوفير خيارات متعددة للحصول على نخبة من المعلمين والمعلمات لتقديم الدروس الخاصة عن بعد لتحقيق التفوق العلمي للطلاب والطالبات.",
+        "imageAlt": "طالب أو طالبة"
+    },
+    "steps": {
+        "title": "خطوات التسجيل في الموقع",
+        "cards": [
+            "التسجيل في الموقع",
+            "اختيار الباقة والمعلم",
+            "السداد وبدء الدروس"
+        ]
+    },
+    "reviews": {
+        "title": "Customer Reviews",
+        "cards": [
+            {
+                "text": "At the end of the second term, I really felt relieved. My daughter improved her grades a lot and became more motivated to study. The teachers are very cooperative and make sure she understands the lesson and even give extra time. They are very committed to teaching.",
+                "author": "Mother of two children"
+            },
+            {
+                "text": "My experience with Moalemy platform is amazing. I started a week before mid-term exams, took 4 intensive lessons, and got high grades. In the second half, I subscribed from the beginning, and thankfully my grades are perfect. The teacher is excellent and explains clearly.",
+                "author": "First-year high school student"
+            },
+            {
+                "text": "Mashallah, Moalemy platform is excellent 😍 The teachers explain very well 👌 I never leave a lesson without understanding it 👩‍🏫.",
+                "author": "Lama"
+            }
+        ]
+    }
+}
